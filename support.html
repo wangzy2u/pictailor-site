@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PicTailor 技术支持 / Support</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #666; --line: #e5e5e5;
+    --accent: #0a7ea4; --card: #f7f7f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131416; --fg: #e8e8e8; --muted: #9a9a9a; --line: #2c2e32;
+      --accent: #4dd0e1; --card: #1c1e21;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+          "PingFang SC", "Hiragino Sans", "Microsoft YaHei", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+  p, li { color: var(--fg); }
+  .meta { color: var(--muted); font-size: .875rem; margin: 0 0 28px; }
+  .lede {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px 18px; margin: 24px 0;
+  }
+  .lede strong { color: var(--accent); }
+  ul { padding-left: 1.25em; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+  nav button {
+    font: inherit; font-size: .875rem; cursor: pointer;
+    background: transparent; color: var(--muted);
+    border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px;
+  }
+  nav button[aria-selected="true"] {
+    background: var(--accent); border-color: var(--accent); color: #fff;
+  }
+  section[hidden] { display: none; }
+  footer {
+    margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: .8125rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav id="langnav">
+  <button data-lang="zh" aria-selected="true">简体中文</button>
+  <button data-lang="zh-TW" aria-selected="false">繁體中文</button>
+  <button data-lang="en" aria-selected="false">English</button>
+  <button data-lang="ja" aria-selected="false">日本語</button>
+</nav>
+
+<section data-lang="zh">
+  <h1>PicTailor 技术支持</h1>
+  <div class="lede">
+    <p><strong>联系邮箱：</strong><a href="mailto:ethan.oldwang@gmail.com">ethan.oldwang@gmail.com</a></p>
+    <p>来信时请写明手机型号、系统版本和遇到的问题。请不要附上证件或您不想分享的照片。</p>
+  </div>
+  <h2>照片没有保存到相册</h2>
+  <p>请打开系统设置，找到 PicTailor，允许它添加或访问照片，然后回到应用重新保存。</p>
+  <h2>抠图不干净，或者没有识别到人像</h2>
+  <p>请在光线均匀的地方重拍，人和背景的颜色尽量有明显区别，画面里只留一个人。</p>
+  <h2>照片会上传吗</h2>
+  <p>不会。抠图、裁剪和压缩都在您的手机上完成。</p>
+  <h2>做好的照片能用于正式申请吗</h2>
+  <p>各机构的要求不同，请以对方的规定为准。部分机构（例如美国国务院）不接受用应用或 AI 修改过的照片，包括更换背景。</p>
+  <h2>隐私</h2>
+  <p><a href="privacy.html#zh">查看隐私政策</a></p>
+</section>
+
+<section data-lang="zh-TW" hidden>
+  <h1>PicTailor 技術支援</h1>
+  <div class="lede">
+    <p><strong>聯絡信箱：</strong><a href="mailto:ethan.oldwang@gmail.com">ethan.oldwang@gmail.com</a></p>
+    <p>來信時請寫明手機型號、系統版本和遇到的問題。請不要附上證件或您不想分享的照片。</p>
+  </div>
+  <h2>照片沒有儲存到相簿</h2>
+  <p>請開啟系統設定，找到 PicTailor，允許它新增或存取照片，然後回到應用程式重新儲存。</p>
+  <h2>去背不乾淨，或者沒有辨識到人像</h2>
+  <p>請在光線均勻的地方重拍，人和背景的顏色盡量有明顯區別，畫面裡只留一個人。</p>
+  <h2>照片會上傳嗎</h2>
+  <p>不會。去背、裁切和壓縮都在您的手機上完成。</p>
+  <h2>做好的照片能用於正式申請嗎</h2>
+  <p>各機構的要求不同，請以對方的規定為準。部分機構（例如美國國務院）不接受用應用程式或 AI 修改過的照片，包括更換背景。</p>
+  <h2>隱私</h2>
+  <p><a href="privacy.html#zh-TW">查看隱私政策</a></p>
+</section>
+
+<section data-lang="en" hidden>
+  <h1>PicTailor Support</h1>
+  <div class="lede">
+    <p><strong>Email: </strong><a href="mailto:ethan.oldwang@gmail.com">ethan.oldwang@gmail.com</a></p>
+    <p>Please include your phone model, system version and what went wrong. Do not attach identity documents or photos you would rather not share.</p>
+  </div>
+  <h2>My photo was not saved to the photo library</h2>
+  <p>Open your system settings, find PicTailor, and allow it to add or access photos. Then go back to the app and save again.</p>
+  <h2>The cutout is rough, or no person was found</h2>
+  <p>Retake the photo in even light, with only one person in the frame and a background that clearly differs in color from the person.</p>
+  <h2>Are my photos uploaded?</h2>
+  <p>No. Cutout, cropping and compression all run on your phone.</p>
+  <h2>Can I use the result for an official application?</h2>
+  <p>Requirements differ between organizations, so please check theirs first. Some authorities, including the U.S. Department of State, do not accept photos changed with apps or AI, and that includes replacing the background.</p>
+  <h2>Privacy</h2>
+  <p><a href="privacy.html#en">Read the privacy policy</a></p>
+</section>
+
+<section data-lang="ja" hidden>
+  <h1>PicTailor サポート</h1>
+  <div class="lede">
+    <p><strong>メール：</strong><a href="mailto:ethan.oldwang@gmail.com">ethan.oldwang@gmail.com</a></p>
+    <p>お問い合わせの際は、機種名、OSのバージョン、発生した問題をお書きください。身分証明書や、共有したくない写真は添付しないでください。</p>
+  </div>
+  <h2>写真が保存されない</h2>
+  <p>システム設定でPicTailorを開き、写真の追加またはアクセスを許可してから、アプリに戻ってもう一度保存してください。</p>
+  <h2>切り抜きがきれいにできない、人物が検出されない</h2>
+  <p>明るさが均一な場所で、人物と背景の色がはっきり異なるように、1人だけで撮り直してください。</p>
+  <h2>写真はアップロードされますか</h2>
+  <p>いいえ。切り抜き、トリミング、圧縮はすべて端末内で行われます。</p>
+  <h2>作成した写真は正式な申請に使えますか</h2>
+  <p>規定は提出先によって異なりますので、事前にご確認ください。米国国務省のように、背景の差し替えなど、アプリやAIで加工した写真を受理しない機関もあります。</p>
+  <h2>プライバシー</h2>
+  <p><a href="privacy.html#ja">プライバシーポリシーを見る</a></p>
+</section>
+
+
+<footer>PicTailor · YD Studio</footer>
+</div>
+
+<script>
+  var nav = document.getElementById('langnav');
+  var sections = document.querySelectorAll('section[data-lang]');
+  var buttons = nav.querySelectorAll('button');
+
+  function show(lang) {
+    sections.forEach(function (s) { s.hidden = s.dataset.lang !== lang; });
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-selected', String(b.dataset.lang === lang));
+    });
+    document.documentElement.lang = lang;
+  }
+
+  nav.addEventListener('click', function (e) {
+    var btn = e.target.closest('button');
+    if (btn) { show(btn.dataset.lang); location.hash = btn.dataset.lang; }
+  });
+
+  // Deep link (#en) wins, otherwise follow the browser language.
+  var initial = location.hash.slice(1);
+  var known = ['zh', 'zh-TW', 'en', 'ja'];
+  if (known.indexOf(initial) === -1) {
+    var nl = (navigator.language || 'zh');
+    initial = nl.indexOf('ja') === 0 ? 'ja'
+            : /^zh-(TW|HK|MO|Hant)/i.test(nl) ? 'zh-TW'
+            : nl.indexOf('zh') === 0 ? 'zh'
+            : 'en';
+  }
+  show(initial);
+</script>
+</body>
+</html>

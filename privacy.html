@@ -64,10 +64,10 @@
 <!-- ============================ 简体中文 ============================ -->
 <section data-lang="zh">
   <h1>PicTailor 隐私政策</h1>
-  <p class="meta">生效日期：2026 年 7 月 30 日 · 最后更新：2026 年 7 月 30 日</p>
+  <p class="meta">生效日期：2026 年 7 月 30 日 · 最后更新：2026 年 12 月 18 日</p>
 
   <div class="lede">
-    <p><strong>PicTailor 不收集、不上传、不共享您的任何个人信息或图片。</strong>应用完全在您的设备上运行，发布版本未申请网络访问权限，技术上无法将任何数据传出设备。</p>
+    <p><strong>PicTailor 不收集、不上传、不共享您的任何个人信息或图片。</strong>应用完全在您的设备上运行，不含任何联网上传数据的功能。Android 发布版本也未申请网络访问权限。</p>
   </div>
 
   <h2>1. 关于本政策</h2>
@@ -77,7 +77,8 @@
   <p><strong>无。</strong>我们不收集任何个人信息，包括但不限于：姓名、邮箱、电话、账号、设备标识符、位置信息、使用行为数据、崩溃日志。本应用不设注册和登录功能，不接入任何广告、分析或崩溃统计 SDK。</p>
 
   <h2>3. 图片的处理方式</h2>
-  <p>您选择的图片仅在设备本地内存中处理。裁剪、缩放、格式转换、压缩、证件照背景替换等全部操作均在设备上完成，图片不会被上传到任何服务器，也不会被本应用保留副本。导出结果仅保存到您指定的位置（设备存储或系统相册）。</p>
+  <p>您选择的图片仅在您的设备上处理。裁剪、缩放、格式转换、压缩、证件照背景替换等全部操作均在设备上完成，图片不会被上传到任何服务器。导出结果保存到系统相册；只有在您主动点击「分享」并选择目标应用时，导出结果才会交给该应用，此后由该应用的隐私政策约束。</p>
+  <p>在您选择图片、拍照或分享时，设备上会产生临时文件，存放在本应用的私有缓存目录中，其他应用无法直接访问。这些文件可能保留到系统清理缓存为止，卸载应用时会一并删除。在 Android 上，您也可以随时在系统设置中清除本应用的缓存。</p>
 
   <h2>4. 权限说明</h2>
   <ul>
@@ -87,13 +88,15 @@
   <p>以上权限均可在系统设置中随时撤销；撤销后对应功能不可用，但不影响其他功能。</p>
 
   <h2>5. 存储在设备上的数据</h2>
-  <p>本应用会在设备本地保存少量数据，用于记住您的偏好：应用设置（默认格式、默认质量、语言等）和月度导出统计（导出次数、节省的空间）。这些数据仅存储在本机，不会发送到任何外部服务，卸载应用即被一并删除。</p>
+  <p>本应用仅在设备本地保存应用设置（例如您选择的界面语言），用于记住您的偏好。我们无法访问这些设置，卸载应用时会从设备上一并删除。如果您开启了系统的备份功能（例如 iCloud 备份或 Android 备份），系统可能会将这些设置备份到您自己的账号中；该备份由系统提供方管理，您可以在系统设置中关闭。上述临时图片文件位于缓存目录，不在系统备份范围内。</p>
+  <p>Android 1.0 版还会在设备本地保存每月导出次数和节省空间的统计，同样不会发送到外部。</p>
 
   <h2>6. EXIF 元数据</h2>
-  <p>启用压缩功能时，本应用会自动去除照片中的 EXIF 元数据，包括 GPS 位置、设备型号、拍摄时间等敏感信息，以降低您在分享图片时意外泄露信息的风险。</p>
+  <p>每次导出时，本应用都会自动从导出的图片中去除 EXIF 元数据，包括 GPS 位置、设备型号、拍摄时间等敏感信息，以降低您在分享图片时意外泄露信息的风险。您的原始照片不会被修改，其中的元数据保持不变。</p>
+  <p>例外：Android 1.0 版导出的图片可能仍保留这些元数据，后续版本会修正。</p>
 
   <h2>7. 第三方组件</h2>
-  <p>本应用使用了若干开源组件（包括 Flutter、Dart image、ONNX Runtime、U²-Net 抠图模型、hive_ce）。这些组件全部在设备本地运行，不包含任何数据采集功能，也不会与外部服务器通信。完整的开源许可证清单可在应用内「设置 → 关于 → 开源许可证」中查看。</p>
+  <p>本应用使用了若干开源组件（包括 Flutter、Dart image、ONNX Runtime、U²-Net 抠图模型、hive_ce）。这些组件全部在设备本地运行，不包含任何数据采集功能，也不会与外部服务器通信。完整的开源许可证清单可在应用内「设置 → 开源许可证」中查看。</p>
 
   <h2>8. 儿童隐私</h2>
   <p>本应用不面向 13 岁以下儿童设计，也不会有意收集儿童的任何信息。由于本应用不收集任何数据，使用者的年龄不会带来额外的隐私风险。</p>
@@ -111,10 +114,10 @@
 <!-- ============================ 繁體中文 ============================ -->
 <section data-lang="zh-TW" hidden>
   <h1>PicTailor 隱私政策</h1>
-  <p class="meta">生效日期：2026 年 7 月 30 日 · 最後更新：2026 年 7 月 30 日</p>
+  <p class="meta">生效日期：2026 年 7 月 30 日 · 最後更新：2026 年 12 月 18 日</p>
 
   <div class="lede">
-    <p><strong>PicTailor 不收集、不上傳、不分享您的任何個人資訊或圖片。</strong>應用程式完全在您的裝置上運作，發布版本未申請網路存取權限，技術上無法將任何資料傳出裝置。</p>
+    <p><strong>PicTailor 不收集、不上傳、不分享您的任何個人資訊或圖片。</strong>應用程式完全在您的裝置上運作，不含任何連網上傳資料的功能。Android 發布版本也未申請網路存取權限。</p>
   </div>
 
   <h2>1. 關於本政策</h2>
@@ -124,7 +127,8 @@
   <p><strong>無。</strong>我們不收集任何個人資訊，包括但不限於：姓名、電子郵件、電話、帳號、裝置識別碼、位置資訊、使用行為資料、當機記錄。本應用程式沒有註冊及登入功能，未接入任何廣告、分析或當機統計 SDK。</p>
 
   <h2>3. 圖片的處理方式</h2>
-  <p>您選擇的圖片僅在裝置本機記憶體中處理。裁切、縮放、格式轉換、壓縮、證件照去背等所有操作皆在裝置上完成，圖片不會被上傳至任何伺服器，本應用程式也不會保留副本。匯出結果僅儲存至您指定的位置（裝置儲存空間或系統相簿）。</p>
+  <p>您選擇的圖片僅在您的裝置上處理。裁切、縮放、格式轉換、壓縮、證件照背景替換等所有操作皆在裝置上完成，圖片不會被上傳至任何伺服器。匯出結果儲存至系統相簿；只有在您主動點選「分享」並選擇目標應用程式時，匯出結果才會交給該應用程式，此後適用該應用程式的隱私政策。</p>
+  <p>在您選擇圖片、拍照或分享時，裝置上會產生暫存檔，存放於本應用程式的私有快取目錄中，其他應用程式無法直接存取。這些檔案可能保留至系統清理快取為止，解除安裝時會一併刪除。在 Android 上，您也可以隨時在系統設定中清除本應用程式的快取。</p>
 
   <h2>4. 權限說明</h2>
   <ul>
@@ -134,13 +138,15 @@
   <p>以上權限皆可於系統設定中隨時撤銷；撤銷後對應功能無法使用，但不影響其他功能。</p>
 
   <h2>5. 儲存在裝置上的資料</h2>
-  <p>本應用程式會在裝置本機儲存少量資料，用於記住您的偏好：應用程式設定（預設格式、預設品質、語言等）及月度匯出統計（匯出次數、節省的空間）。這些資料僅儲存在本機，不會傳送至任何外部服務，解除安裝後即一併刪除。</p>
+  <p>本應用程式僅在裝置本機儲存應用程式設定（例如您選擇的介面語言），用於記住您的偏好。我們無法存取這些設定，解除安裝時會從裝置上一併刪除。如果您開啟了系統的備份功能（例如 iCloud 備份或 Android 備份），系統可能會將這些設定備份至您自己的帳號；該備份由系統供應商管理，您可以在系統設定中關閉。上述暫存圖片檔位於快取目錄，不在系統備份範圍內。</p>
+  <p>Android 1.0 版還會在裝置本機儲存每月匯出次數和節省空間的統計，同樣不會傳送到外部。</p>
 
   <h2>6. EXIF 中繼資料</h2>
-  <p>啟用壓縮功能時，本應用程式會自動移除照片中的 EXIF 中繼資料，包括 GPS 位置、裝置型號、拍攝時間等敏感資訊，以降低您分享圖片時意外洩漏資訊的風險。</p>
+  <p>每次匯出時，本應用程式都會自動從匯出的圖片中移除 EXIF 中繼資料，包括 GPS 位置、裝置型號、拍攝時間等敏感資訊，以降低您分享圖片時意外洩漏資訊的風險。您的原始照片不會被修改，其中的中繼資料保持不變。</p>
+  <p>例外：Android 1.0 版匯出的圖片可能仍保留這些中繼資料，後續版本會修正。</p>
 
   <h2>7. 第三方元件</h2>
-  <p>本應用程式使用了若干開源元件（包括 Flutter、Dart image、ONNX Runtime、U²-Net 去背模型、hive_ce）。這些元件全部在裝置本機執行，不含任何資料蒐集功能，也不會與外部伺服器通訊。完整的開源授權清單可於應用程式內「設定 → 關於 → 開源授權」中檢視。</p>
+  <p>本應用程式使用了若干開源元件（包括 Flutter、Dart image、ONNX Runtime、U²-Net 去背模型、hive_ce）。這些元件全部在裝置本機執行，不含任何資料蒐集功能，也不會與外部伺服器通訊。完整的開源授權清單可於應用程式內「設定 → 開源授權」中檢視。</p>
 
   <h2>8. 兒童隱私</h2>
   <p>本應用程式並非為 13 歲以下兒童設計，也不會有意收集兒童的任何資訊。由於本應用程式不收集任何資料，使用者的年齡不會帶來額外的隱私風險。</p>
@@ -158,10 +164,10 @@
 <!-- ============================ English ============================ -->
 <section data-lang="en" hidden>
   <h1>PicTailor Privacy Policy</h1>
-  <p class="meta">Effective: 30 July 2026 · Last updated: 30 July 2026</p>
+  <p class="meta">Effective: 30 July 2026 · Last updated: 18 December 2026</p>
 
   <div class="lede">
-    <p><strong>PicTailor does not collect, upload, or share any of your personal information or images.</strong> The app runs entirely on your device. The released build does not request network access permission, so it is technically incapable of sending any data off your device.</p>
+    <p><strong>PicTailor does not collect, upload, or share any of your personal information or images.</strong> The app runs entirely on your device and contains no feature that uploads data over a network. The released Android build also does not request network access permission.</p>
   </div>
 
   <h2>1. About This Policy</h2>
@@ -171,7 +177,8 @@
   <p><strong>None.</strong> We collect no personal information whatsoever, including but not limited to: name, email address, phone number, account credentials, device identifiers, location data, usage analytics, or crash logs. The App has no sign-up or sign-in, and integrates no advertising, analytics, or crash-reporting SDKs.</p>
 
   <h2>3. How Images Are Processed</h2>
-  <p>Images you select are processed only in local memory on your device. All operations — cropping, resizing, format conversion, compression, and ID-photo background replacement — run on-device. Images are never uploaded to any server, and the App retains no copies. Exported results are saved only to the location you choose (device storage or your system photo library).</p>
+  <p>Images you select are processed only on your device. All operations — cropping, resizing, format conversion, compression, and ID-photo background replacement — run on-device, and images are never uploaded to any server. Exported results are saved to your system photo library. An exported image is passed to another app only when you tap Share and choose that app; from then on, that app's own privacy policy applies.</p>
+  <p>When you select an image, take a photo, or share a result, temporary files are created on your device in the App's private cache directory, which other apps cannot access directly. These files may remain until the system clears the cache, and they are deleted when you uninstall the App. On Android, you can also clear the App's cache at any time in your system settings.</p>
 
   <h2>4. Permissions</h2>
   <ul>
@@ -181,13 +188,15 @@
   <p>You may revoke these permissions at any time in your system settings. Doing so disables the corresponding feature but does not affect the rest of the App.</p>
 
   <h2>5. Data Stored on Your Device</h2>
-  <p>The App stores a small amount of data locally to remember your preferences: app settings (default format, default quality, language, and similar) and monthly export statistics (export count, space saved). This data never leaves your device, is never sent to any external service, and is deleted when you uninstall the App.</p>
+  <p>The App stores only its settings on your device, such as the display language you choose, to remember your preferences. We have no access to these settings, and they are deleted from your device when you uninstall the App. If you have turned on your system's backup feature (such as iCloud Backup or Android Backup), the system may back up these settings to your own account. That backup is managed by the system provider, and you can turn it off in your system settings. The temporary image files described above are in the cache directory and are not included in system backups.</p>
+  <p>Version 1.0 for Android also keeps monthly counts of exports and space saved on your device. These are not sent anywhere either.</p>
 
   <h2>6. EXIF Metadata</h2>
-  <p>When compression is enabled, the App automatically strips EXIF metadata from your photos — including GPS location, device model, and capture time — reducing the risk of unintentionally disclosing sensitive information when you share an image.</p>
+  <p>Every time you export, the App automatically strips EXIF metadata from the exported image — including GPS location, device model, and capture time — reducing the risk of unintentionally disclosing sensitive information when you share an image. Your original photo is not modified and keeps its metadata.</p>
+  <p>Exception: images exported by version 1.0 for Android may still contain this metadata. A later version will correct this.</p>
 
   <h2>7. Third-Party Components</h2>
-  <p>The App is built with open-source components including Flutter, Dart image, ONNX Runtime, the U²-Net segmentation model, and hive_ce. All of these run locally on your device, contain no data-collection functionality, and do not communicate with any external server. The full list of open-source licenses is available in the App under Settings → About → Open Source Licenses.</p>
+  <p>The App is built with open-source components including Flutter, Dart image, ONNX Runtime, the U²-Net segmentation model, and hive_ce. All of these run locally on your device, contain no data-collection functionality, and do not communicate with any external server. The full list of open-source licenses is available in the App under Settings → Open Source Licenses.</p>
 
   <h2>8. Children's Privacy</h2>
   <p>The App is not directed at children under 13, and we do not knowingly collect any information from children. Because the App collects no data at all, a user's age presents no additional privacy risk.</p>
@@ -205,10 +214,10 @@
 <!-- ============================ 日本語 ============================ -->
 <section data-lang="ja" hidden>
   <h1>PicTailor プライバシーポリシー</h1>
-  <p class="meta">発効日：2026年7月30日 · 最終更新：2026年7月30日</p>
+  <p class="meta">発効日：2026年7月30日 · 最終更新：2026年12月18日</p>
 
   <div class="lede">
-    <p><strong>PicTailorは、お客様の個人情報および画像を一切収集・送信・共有しません。</strong>本アプリは完全に端末上で動作し、リリース版はネットワークアクセス権限を要求していないため、技術的にデータを端末外へ送信できません。</p>
+    <p><strong>PicTailorは、お客様の個人情報および画像を一切収集・送信・共有しません。</strong>本アプリは完全に端末上で動作し、ネットワーク経由でデータを送信する機能はありません。また、Androidのリリース版はネットワークアクセス権限を要求していません。</p>
   </div>
 
   <h2>1. 本ポリシーについて</h2>
@@ -218,7 +227,8 @@
   <p><strong>ありません。</strong>氏名、メールアドレス、電話番号、アカウント情報、端末識別子、位置情報、利用状況データ、クラッシュログを含め、いかなる個人情報も収集しません。本アプリには登録・ログイン機能がなく、広告・解析・クラッシュ収集のSDKを一切組み込んでいません。</p>
 
   <h2>3. 画像の処理方法</h2>
-  <p>お客様が選択した画像は、端末のローカルメモリ上でのみ処理されます。切り抜き、リサイズ、形式変換、圧縮、証明写真の背景置換を含むすべての処理は端末上で完結し、画像がサーバーに送信されることはなく、本アプリが複製を保持することもありません。書き出した結果は、お客様が指定した保存先（端末ストレージまたはシステムの写真ライブラリ）にのみ保存されます。</p>
+  <p>お客様が選択した画像は、お客様の端末上でのみ処理されます。切り抜き、リサイズ、形式変換、圧縮、証明写真の背景置換を含むすべての処理は端末上で完結し、画像がサーバーに送信されることはありません。書き出した結果は、システムの写真ライブラリに保存されます。書き出した画像が他のアプリに渡されるのは、お客様が「共有」をタップして共有先のアプリを選択した場合のみです。その後の取り扱いには、共有先アプリのプライバシーポリシーが適用されます。</p>
+  <p>画像の選択、撮影、共有の際には、端末内に一時ファイルが作成され、本アプリ専用のキャッシュ領域に保存されます。他のアプリがこの領域に直接アクセスすることはできません。一時ファイルは、システムがキャッシュを整理するまで残る場合がありますが、アプリを削除すると同時に消去されます。Androidでは、システム設定から本アプリのキャッシュをいつでも消去できます。</p>
 
   <h2>4. 権限について</h2>
   <ul>
@@ -228,13 +238,15 @@
   <p>これらの権限は、システム設定からいつでも取り消せます。取り消した場合、該当機能はご利用いただけなくなりますが、その他の機能には影響しません。</p>
 
   <h2>5. 端末に保存されるデータ</h2>
-  <p>本アプリは、お客様の設定を記憶するために少量のデータを端末内に保存します。アプリ設定（既定の形式、既定の品質、言語など）と月次の書き出し統計（書き出し回数、削減容量）です。これらは端末内にのみ保存され、外部サービスへ送信されることはなく、アプリを削除すると同時に消去されます。</p>
+  <p>本アプリが端末内に保存するのは、お客様の設定を記憶するためのアプリ設定（選択した表示言語など）のみです。当方がこれらの設定にアクセスすることはできません。アプリを削除すると、端末から同時に消去されます。システムのバックアップ機能（iCloudバックアップやAndroidバックアップなど）を有効にしている場合、これらの設定がシステムによってお客様ご自身のアカウントにバックアップされることがあります。このバックアップはシステム提供元が管理するもので、システム設定から無効にできます。前述の一時的な画像ファイルはキャッシュ領域にあり、システムのバックアップには含まれません。</p>
+  <p>Android版1.0は、月ごとの書き出し回数と節約容量も端末内に保存します。これらも外部には送信されません。</p>
 
   <h2>6. EXIFメタデータ</h2>
-  <p>圧縮機能を有効にすると、本アプリはGPS位置情報、端末モデル、撮影日時などを含むEXIFメタデータを自動的に除去します。これにより、画像を共有する際に意図せず情報が漏れるリスクを軽減します。</p>
+  <p>書き出しのたびに、本アプリはGPS位置情報、端末モデル、撮影日時などを含むEXIFメタデータを書き出した画像から自動的に除去します。これにより、画像を共有する際に意図せず情報が漏れるリスクを軽減します。元の写真は変更されず、メタデータもそのまま残ります。</p>
+  <p>例外：Android版1.0で書き出した画像には、これらのメタデータが残る場合があります。今後のバージョンで修正します。</p>
 
   <h2>7. サードパーティコンポーネント</h2>
-  <p>本アプリは、Flutter、Dart image、ONNX Runtime、U²-Netセグメンテーションモデル、hive_ceなどのオープンソースコンポーネントを使用しています。いずれも端末上でローカルに動作し、データ収集機能を持たず、外部サーバーと通信しません。ライセンス全文は、アプリ内の「設定 → このアプリについて → オープンソースライセンス」からご確認いただけます。</p>
+  <p>本アプリは、Flutter、Dart image、ONNX Runtime、U²-Netセグメンテーションモデル、hive_ceなどのオープンソースコンポーネントを使用しています。いずれも端末上でローカルに動作し、データ収集機能を持たず、外部サーバーと通信しません。ライセンス全文は、アプリ内の「設定 → オープンソースライセンス」からご確認いただけます。</p>
 
   <h2>8. お子様のプライバシー</h2>
   <p>本アプリは13歳未満のお子様を対象としておらず、お子様の情報を意図的に収集することはありません。本アプリはいかなるデータも収集しないため、利用者の年齢による追加的なプライバシーリスクは生じません。</p>
